@@ -1,4 +1,3 @@
-# The ThumbFish Architecture
 ThumbFish works using two modules, ThumbFish.dll (COM SelfReg) and Provider.dll (Win32 DLL).
 
 ## ThumbFish.dll 
